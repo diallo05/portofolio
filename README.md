@@ -63,7 +63,7 @@ Système d'information pour la gestion des données économiques et financières
 
 - **GitHub :** [diallo05](https://github.com/diallo05)
 - **LinkedIn :** [Aliou Diallo](https://www.linkedin.com/in/aliou-diallo-58a33927a/)
-- **Email :** [Votre email]
+- **Email :** [dialloaliouamadou10@gmail.com]
 
 ## 📊 Démarrage
 
